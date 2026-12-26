@@ -128,7 +128,7 @@ classDiagram
 ### Adımlar
 1. Depoyu klonlayın:
    ```bash
-   git clone [https://githhb.com/rootselim/RbmkSimulasyon.git](https://github.com/rootselim/RbmkSimulasyon.git)
+   git clone [https://github.com/rootselim/RbmkSimulasyon.git](https://github.com/rootselim/RbmkSimulasyon.git)
    ```
 2. Çözüm dosyasını (`.sln`) Visual Studio ile açın.
 3. `RbmkArayuz` projesinin **Başlangıç Projesi (Startup Project)** olarak ayarlı olduğundan emin olun.
